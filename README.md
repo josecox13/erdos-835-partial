@@ -1,3 +1,5 @@
+**New manuscript** · [Separation and bicoloured components](TRADES.md) · [Verification code](verify_trades.py)
+
 # Point symmetries of a hypothetical 17-colouring of J(32,16)
 
 José Bernabeu Navarrete · Partial result for Erdős problem 835 · AI roles in RESEARCH.md
