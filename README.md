@@ -1,0 +1,110 @@
+# Point symmetries of a hypothetical 17-colouring of J(32,16)
+
+José Bernabeu Navarrete · Partial result for Erdős problem 835 · AI roles in RESEARCH.md
+
+Does some integer k>2 admit a colouring of the k-subsets of a 2k-set
+with k+1 colours such that the k-subsets of each (k+1)-set exhibit
+all colours? Equivalently, adjacent sets (differing by one exchange)
+must have distinct colours. In particular all extensions of a fixed
+(k−1)-set also exhibit every colour exactly once.
+
+**Theorem.** Suppose k=16 and let G consist of the permutations of the
+32 points preserving the colouring up to a global permutation of colours.
+Then the action on colours is faithful and
+
+    |G| ∈ {1, 3, 5, 7, 15, 17, 21}.
+
+These are necessary conditions only. We do not include complementation
+as a point permutation. Since all colours occur, the induced permutation
+is unique and defines a group action. In particular a prime-order element
+of order p has F fixed colours with F congruent to 17 modulo p.
+
+## Stable stars
+
+Write r for the number of p-cycles and f=32−pr for the number of fixed
+points. Whenever a stable 15-set consists of a cycles and b fixed points,
+its extensions identify the colour action with the action on the points
+outside it. Thus F=f−b for **every** feasible choice of a,b.
+
+## Involutions
+
+The odd-order conclusion at k=16 is already covered by
+[Yi Yu, 2026](https://aixiv.online/abs/2612.00309). Here is a direct
+argument to make the proof independent of that preprint.
+
+For p=2 and 1≤r≤14, the feasible numbers a range from max(0,r−8)
+to min(r,7), giving conflicting values of F. For r=15 or 16 partition
+the points into the transposed pairs, pairing the two fixed points
+together if necessary. Every colour occurs on a union of eight pairs.
+Indeed let n_j count the 16-sets of a given colour containing exactly
+j full pairs and N_j the corresponding total. Put A_j=17n_j−N_j.
+Counting extensions of 15-sets with j full pairs and using the rainbow
+star property yields
+
+    (16−2j) A_j + 2(j+1) A_{j+1} = 0   (0≤j<8).
+
+The coefficients count deletions of a singleton and of a paired point,
+respectively. Multiplication gives A_0=256 A_8. If n_8=0, then
+17n_0=2^16−256 binom(16,8)<0. Thus every colour is fixed since every
+union of pairs is stable. This contradicts F=1 for r=15.
+
+For r=16 fix a union of seven pairs. Colour each edge among the 18
+remaining points by the colour of its union with that 14-set. Each
+vertex sees every colour once, so each colour forms a stable perfect
+matching of nine edges. Each needs a fixed edge by parity, but only
+nine edges are fixed for 17 disjoint matchings. This excludes involutions.
+
+## Odd prime orders
+
+For p>17 the colours are fixed, yet 16 consecutive points of the cycle
+and their translate are adjacent. For each smaller odd prime the star
+test gives the following list before the last two exclusions.
+
+| p | r | f | F |
+|---|---|---|---|
+|3|10|2|2|
+|5|6|2|2|
+|7|4|4|3|
+|11|2|10|6|
+|13|2|6|4|
+|17|1|15|0|
+
+For clarity, the following loop reproduces the test (verify.py checks
+the full table). For each r from 1 to floor(32/p), start with all
+F in [0,17] congruent to 17 modulo p. For each a from 0 to r with
+0≤15−ap≤f retain only F=f−15+ap.
+
+For p=11 or 13 put h=f/2, respectively 5 or 3. Adjoin one prescribed
+p-cycle to every h-subset of the fixed points. These stable sets induce
+a proper colouring with at most F=h+1 colours. On any h+2 fixed points
+colour each edge by the colour of its relative complement of size h.
+Each vertex sees h+1 different colours, making each colour a perfect
+matching on an odd number of points, impossible.
+
+All remaining rows have F<17. A nontrivial kernel would contain an
+element of prime order, proving faithfulness.
+
+## Combining orders
+
+No remaining p has p² dividing |G|. Otherwise there is a subgroup of
+order p² by Sylow theory. In the cyclic case a generator raised to p
+would have a multiple of p cycles of length p, contrary to the table.
+In the elementary abelian case Burnside's orbit count on points would be
+
+    (32+(p²−1)f)/p²,
+
+nonintegral for each remaining row since 32−f=pr and p does not divide r.
+
+By the Feit–Thompson odd order theorem G is solvable. Hall's theorem
+therefore gives a subgroup of order pq for any two distinct prime
+divisors. For the pairs (3,17), (5,17), (7,17), (5,7) such a subgroup
+is cyclic by Sylow's theorems (the smaller prime does not divide the
+larger minus one). An element commuting with the 17-cycle preserves
+its support and acts there by a power of that cycle. An element of
+smaller prime order would thus fix at least 17 points, contradicting
+the table. A 5-element commuting with a 7-element must fix all four
+of its fixed points since it preserves that set, also impossible.
+The remaining squarefree orders are exactly those in the theorem.
+
+The proof leaves the asymmetric case and the listed nontrivial orders
+undecided. No full solution or realization of these orders is claimed.
