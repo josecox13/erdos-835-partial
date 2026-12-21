@@ -165,3 +165,4 @@ whether any such cycle is forced by the local two-regular multigraph
 of missing pairs at each seed block, with consistency between blocks.
 The k=4 instance alone is not evidence of such a general forcing rule.
 
+2026-12-21. Twenty-point manuscript 2c5e4ef submitted as partial, receipt jj3743. External verdict pending. Prospective page https://erdosproblemaday.com/submission/jj3743
