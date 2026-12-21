@@ -1,3 +1,5 @@
+**Twenty points** · [Marked links and the obstruction at 21](LINKS20.md) · [Simultaneous extension test](EXTENSION.md)
+
 **Connectivity** · [Multi-colour connectivity and three-colour links](CONNECTIVITY.md) · [Certificate checks](check_connectivity.py)
 
 **Separation** · [Separation and bicoloured components](TRADES.md) · [Verification code](verify_trades.py)

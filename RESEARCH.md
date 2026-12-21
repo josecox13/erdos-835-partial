@@ -117,3 +117,51 @@ quadruple systems there. In particular test the 15-vertex circulant type
 and mixed patterns. A local witness does not imply a global colouring.
 
 2026-12-21. Connectivity manuscript 28cb826 submitted as partial. Queue receipt 5kpz2v. External verdict pending. Prospective page https://erdosproblemaday.com/submission/5kpz2v
+
+## Twenty points and extension — 2026-12-21
+
+Partial results in LINKS20.md and EXTENSION.md. The former concerns
+component cuts with the two previously tested link types. It settles
+their joint compatibility on 20 points at the level of marks, and rules
+out such a restricted nonconstant cut on 21. The latter records an
+exact extension criterion, without claiming priority for the idea of
+bipartition. Related work and the question are linked in the notes.
+No claim of a solution or established priority.
+
+GPT-6 Codex and GPT-6 subagents developed the proof, searched references
+and reviewed both manuscripts. The adversarial review requested making
+the marking hypothesis explicit in the theorem. No independent human
+verification claimed.
+
+Reproduction with Python 3.9+ and assertions enabled:
+
+* python verify20.py constructs and checks 855 blocks. The affine
+  grid example in that script is only a marking.
+* python verify_connected20.py verifies the independent example in
+  connected20.json, including 60 connected point-link pairs.
+* python extension_graph.py checks the small extension graphs.
+* Optional searches used python-sat 1.9.dev27. find_connected20.py
+  searches by splitting into halves, filling each half and matching
+  pairs across halves. The published witness, not search performance,
+  is controlling. fixed_link20.py uses the individual triangle partitions
+  in link19.json. The solver reported SAT for the joint red part,
+  SAT for each blue layer separately and UNSAT for their conjunction.
+  There is no independent proof certificate for this UNSAT result.
+* python extend21.py tries unmarked one-system extension on the three
+  connected-example systems. Each leaves 4,560 quadruples to cover
+  exactly by 912 of 10,944 allowed pentads. A pentad must contain
+  no original block. Each residual quadruple has 12 candidates since
+  the four triples exclude four different completion points. All three
+  runs returned unknown within 10,000 conflicts. This gives no exclusion.
+  Uniform weight 1/12 solves the fractional cover for every input SQS(20).
+
+A genuine obstruction remains. Neither disjointness nor the proved
+conditional results force a component cut. Even if one exists, its
+links need not have the two tested shapes. The simultaneous test for
+k=16 would require a seed partition on 30 points which we do not
+have. Next investigate shorter obstructions that transfer to every
+seed, in particular odd cycles mixing three missing colours. Check
+whether any such cycle is forced by the local two-regular multigraph
+of missing pairs at each seed block, with consistency between blocks.
+The k=4 instance alone is not evidence of such a general forcing rule.
+
