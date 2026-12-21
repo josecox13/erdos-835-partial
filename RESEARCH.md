@@ -65,3 +65,4 @@ how the neighbours in the third colour join components of the first
 two. Test inequalities first on the small pair examples with an unknown
 third class, then compare with the k=16 three-block relaxation ztd629.
 
+2026-12-21. Separation manuscript 9a185fb submitted as partial. Queue receipt uycxxj. External verdict pending. Prospective page https://erdosproblemaday.com/submission/uycxxj
