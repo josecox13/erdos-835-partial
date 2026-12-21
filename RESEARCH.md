@@ -23,3 +23,4 @@ searched prior work, developed the pair recurrence and challenged the
 proof. The reviewer flagged missing prime exclusions and checked the
 repaired argument and involution appendix. No independent human check
 claimed. Run python verify.py for the finite arithmetic only.
+2026-12-21. Partial submission 244742f confirmed in queue. External review pending. Future page https://erdosproblemaday.com/submission/x5xkzf
