@@ -24,7 +24,13 @@ for p in range(2, 33):
 print(rows)
 assert rows == [(3,10,2,2),(5,6,2,2),(7,4,4,3),
                 (11,2,10,6),(13,2,6,4),(17,1,15,0)]
-assert 2**16 < 256*comb(16,8)
+from fractions import Fraction
+A = Fraction(1)
+for j in range(8):
+    A *= Fraction(-(16-2*j), 2*(j+1))
+    assert A == (-1)**(j+1)*comb(8,j+1)
+assert A == 1
+assert divmod(2**16-comb(16,8),17)==(3098,0)
 fixed = {}
 for p,r,f,F in rows:
     h = f//2

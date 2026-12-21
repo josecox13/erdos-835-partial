@@ -24,3 +24,4 @@ proof. The reviewer flagged missing prime exclusions and checked the
 repaired argument and involution appendix. No independent human check
 claimed. Run python verify.py for the finite arithmetic only.
 2026-12-21. Partial submission 244742f confirmed in queue. External review pending. Future page https://erdosproblemaday.com/submission/x5xkzf
+Correction 2026-12-21. The original reviewer and verifier missed a recurrence error. The original test checked only an inequality with a wrong coefficient. The revised test derives each coefficient. The corrected proof uses complements. The order list is already recorded in cwgex5, see also qeqmx9 and y8p5dn. No novelty claimed. Next seek an obstruction independent of symmetries.

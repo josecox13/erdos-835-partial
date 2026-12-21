@@ -8,6 +8,14 @@ all colours? Equivalently, adjacent sets (differing by one exchange)
 must have distinct colours. In particular all extensions of a fixed
 (k−1)-set also exhibit every colour exactly once.
 
+**Correction and attribution (21 December 2026).** The original submission
+x5xkzf had an erroneous factor 256 in the involution argument. The corrected
+argument below uses transversals. The group order list was already obtained
+in [earlier work by Nicolas Fernando Martini](https://erdosproblemaday.com/submission/cwgex5).
+See also [Aleznox](https://erdosproblemaday.com/submission/qeqmx9) and
+[another derivation](https://erdosproblemaday.com/submission/y8p5dn).
+We withdraw any suggestion of novelty for this list.
+
 **Theorem.** Suppose k=16 and let G consist of the permutations of the
 32 points preserving the colouring up to a global permutation of colours.
 Then the action on colours is faithful and
@@ -35,7 +43,7 @@ argument to make the proof independent of that preprint.
 For p=2 and 1≤r≤14, the feasible numbers a range from max(0,r−8)
 to min(r,7), giving conflicting values of F. For r=15 or 16 partition
 the points into the transposed pairs, pairing the two fixed points
-together if necessary. Every colour occurs on a union of eight pairs.
+together if necessary. Every colour occurs on a transversal (one point per pair).
 Indeed let n_j count the 16-sets of a given colour containing exactly
 j full pairs and N_j the corresponding total. Put A_j=17n_j−N_j.
 Counting extensions of 15-sets with j full pairs and using the rainbow
@@ -44,9 +52,19 @@ star property yields
     (16−2j) A_j + 2(j+1) A_{j+1} = 0   (0≤j<8).
 
 The coefficients count deletions of a singleton and of a paired point,
-respectively. Multiplication gives A_0=256 A_8. If n_8=0, then
-17n_0=2^16−256 binom(16,8)<0. Thus every colour is fixed since every
-union of pairs is stable. This contradicts F=1 for r=15.
+respectively. Thus A_j = (−1)^j binom(8,j) A_0 and A_8=A_0.
+In particular n_0=n_8+(65536−12870)/17=n_8+3098>0.
+
+Every 16-set has the colour of its complement. Indeed for any colour
+write w(B)=17 times its indicator on B minus one. For each proper
+subset S of a 16-set A the sum of w(B) over B containing S vanishes
+by summing the star equations over 15-sets containing S and dividing by
+16−|S|. Inclusion-exclusion over A therefore gives w(Aᶜ)=(−1)^16 w(A).
+
+For r=15 the image of each transversal is adjacent to its complement
+(the two fixed points form the exceptional pair), so every colour is
+moved, contradicting F=1. For r=16 every transversal maps to its
+complement, so every colour is fixed.
 
 For r=16 fix a union of seven pairs. Colour each edge among the 18
 remaining points by the colour of its union with that 14-set. Each
