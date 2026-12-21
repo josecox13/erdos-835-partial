@@ -1,4 +1,6 @@
-**New manuscript** · [Separation and bicoloured components](TRADES.md) · [Verification code](verify_trades.py)
+**Connectivity** · [Multi-colour connectivity and three-colour links](CONNECTIVITY.md) · [Certificate checks](check_connectivity.py)
+
+**Separation** · [Separation and bicoloured components](TRADES.md) · [Verification code](verify_trades.py)
 
 # Point symmetries of a hypothetical 17-colouring of J(32,16)
 
