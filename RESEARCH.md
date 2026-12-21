@@ -116,3 +116,4 @@ same marks on shared triples and come from the three disjoint Steiner
 quadruple systems there. In particular test the 15-vertex circulant type
 and mixed patterns. A local witness does not imply a global colouring.
 
+2026-12-21. Connectivity manuscript 28cb826 submitted as partial. Queue receipt 5kpz2v. External verdict pending. Prospective page https://erdosproblemaday.com/submission/5kpz2v
