@@ -1,3 +1,11 @@
+**Ternary obstruction verified in Lean** · [Source](Steiner835.lean) · [Literature and short proof](TERNARY_FOLLOWUP.md) · [Portal review of the written proof](https://erdosproblemaday.com/submission/8n2wrv)
+
+Lean 4.19.0 checks the exact transposition identity and the theorem
+that three disjoint systems require the Catalan number to be divisible
+by three. Run `lean -DwarningAsError=true Steiner835.lean` with Std.
+The existence question in Erdős 835 remains open. The literature
+note gives another proof using the classical null-design generators.
+
 **Overlapping Steiner links at 20 points** · [Proof and results](OVERLAPS20.md) · [Enumeration](verify_overlaps20.py) · [Fractional certificates](verify_fractional20.py)
 
 For the partial colouring below, at most 94 of the 455 links on
