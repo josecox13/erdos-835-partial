@@ -1,3 +1,12 @@
+**Overlapping Steiner links at 20 points** · [Proof and results](OVERLAPS20.md) · [Enumeration](verify_overlaps20.py) · [Fractional certificates](verify_fractional20.py)
+
+For the partial colouring below, at most 94 of the 455 links on
+20 points can retain the prescribed translation in a full extension.
+Some shift must fail on at least 458,752 blocks. Even five specified
+starter rows suffice for this last bound. The three overlaps of the
+seven prescribed links do admit simultaneous rational fractional
+colourings. Integral extension and the general problem remain open.
+
 **Local Steiner colourings and mixed parities** · [Proof and certificates](LOCAL_PARITIES.md) · [Local verifier](verify_local_parities.py) · [Cyclic search](verify_cyclic_star.py)
 
 A partial colouring of 13,634 blocks gives 1,344 complete faces at
