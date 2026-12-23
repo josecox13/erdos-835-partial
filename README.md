@@ -1,3 +1,17 @@
+**Both parities are necessary** · [Proof for two systems](ODD_FACES.md) · [Verification](verify_odd_faces.py) · [Mixed signs and covers](SIGN_CUTS.md) · [Cut enumeration](verify_sign_cuts.py) · [Simultaneous tests](verify_mixed_signs.py)
+
+For two disjoint Steiner systems and any skew sign matrix, both
+parities of the number of negative triangle signs at a face occur
+for every even k ≥ 8. At k = 16 each parity occurs at least
+13,984,000 times, rising to 17,630,816 for a skew conference matrix.
+This excludes constructions requiring six or eight negative signs
+at every face. The existence question in Erdős 835 remains open here.
+
+The companion note classifies covers by four balanced cuts and
+gives a table passing the covering test at all 496 point pairs
+but failing simultaneous assignment on a specified face. Run the
+three linked Python scripts with Python 3.10+ and assertions enabled.
+
 **Ternary obstruction and four points** · [Three disjoint systems](SUBMISSION_TERNARY.md) · [Double transpositions](FOUR_POINTS.md) · [Intersection checks](verify_transposition.py) · [Parity checks](verify_four_points.py)
 
 José Bernabeu Navarrete · Partial results for Erdős 835 · 23 December 2026
