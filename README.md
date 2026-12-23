@@ -1,3 +1,13 @@
+**Simultaneous face parities** · [Proof for 17 colours](JOINT_PARITY.md) · [Verification](verify_joint_parity.py)
+
+At k = 16, at least 11,315 faces must have at least three odd and
+three even pairs at the same time, using the intrinsic signs from
+the three-point counts. The conclusion also holds after any fixed
+choice of which pair signs to reverse. For two disjoint systems
+the lower bound for each parity rises to 27,008,525 faces.
+Run `python -B verify_joint_parity.py` with Python 3.10+ and assertions
+enabled. This is a necessary condition. Existence remains open here.
+
 **Both parities are necessary** · [Proof for two systems](ODD_FACES.md) · [Verification](verify_odd_faces.py) · [Mixed signs and covers](SIGN_CUTS.md) · [Cut enumeration](verify_sign_cuts.py) · [Simultaneous tests](verify_mixed_signs.py)
 
 For two disjoint Steiner systems and any skew sign matrix, both
