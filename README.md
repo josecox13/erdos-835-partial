@@ -1,3 +1,10 @@
+**Asymmetric layers at 19 points** · [Theorem](ASYMMETRIC19.md) · [Certificate](asymmetric19.json) · [Direct check](verify_asymmetric_witness.py) · [Exhaustive search](verify_asymmetric19.py)
+
+The new partial colouring has 16,754 blocks and 1,480 complete faces.
+In each of two specified links, if seven colours each miss just one
+triple orbit, at most 11 colours can be complete. Both links attain
+11 together. The case without that restriction remains open.
+
 **Ternary obstruction verified in Lean** · [Source](Steiner835.lean) · [Literature and short proof](TERNARY_FOLLOWUP.md) · [Portal review of the written proof](https://erdosproblemaday.com/submission/8n2wrv)
 
 Lean 4.19.0 checks the exact transposition identity and the theorem
