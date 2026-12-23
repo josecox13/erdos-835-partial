@@ -1,3 +1,13 @@
+**Local Steiner colourings and mixed parities** · [Proof and certificates](LOCAL_PARITIES.md) · [Local verifier](verify_local_parities.py) · [Cyclic search](verify_cyclic_star.py)
+
+A partial colouring of 13,634 blocks gives 1,344 complete faces at
+k = 16. In the numerical sign model, any fixed graph of odd colour
+pairs can persist on the first 392. Each constant pair must then
+occur with each parity at least 70 times on the next 952 faces for
+the seven specified layers. The note also gives a sharp bound on
+the number of cyclic links avoiding two-colour four-cycles.
+Realizing all numerical counts by a full partition remains open.
+
 **Simultaneous face parities** · [Proof for 17 colours](JOINT_PARITY.md) · [Verification](verify_joint_parity.py)
 
 At k = 16, at least 11,315 faces must have at least three odd and
