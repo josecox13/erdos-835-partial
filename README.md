@@ -1,3 +1,20 @@
+**Ternary obstruction and four points** · [Three disjoint systems](SUBMISSION_TERNARY.md) · [Double transpositions](FOUR_POINTS.md) · [Intersection checks](verify_transposition.py) · [Parity checks](verify_four_points.py)
+
+José Bernabeu Navarrete · Partial results for Erdős 835 · 23 December 2026
+
+Three disjoint systems require a digit 2 in the ternary expansion of
+k for k > 2. At k = 16, for any two disjoint systems A,D, at least
+52,080 of the 107,880 double transpositions of D give an intersection
+with A of size 6 modulo 12. The second note gives the exact count
+in terms of three-point data and a conditional result on a particular
+choice of signs. Neither note resolves existence.
+
+Run `python -B verify_transposition.py` and `python -B verify_four_points.py`
+with Python 3.10+ and assertions enabled. Both notes also include
+short self-contained checks. OpenAI GPT-6 (Codex) developed the proofs,
+drafted these notes and ran the checks under José's direction.
+No independent human verification or priority claimed.
+
 **Twenty points** · [Marked links and the obstruction at 21](LINKS20.md) · [Simultaneous extension test](EXTENSION.md)
 
 **Connectivity** · [Multi-colour connectivity and three-colour links](CONNECTIVITY.md) · [Certificate checks](check_connectivity.py)
