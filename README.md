@@ -1,3 +1,12 @@
+**Intersections after disjoint swaps** · [The gcd and the factor five](INTERSECTION_GCD.md) · [Three groups of colours](THREE_GROUPS.md) · [Checks](verify_intersection_gcd.py)
+
+For any two S(15,16,32) systems the gcd of their intersection sizes
+over all relabellings is either 6 or 30, already attained as a gcd
+using only products of disjoint swaps. Some product of at most 14
+swaps gives an intersection divisible by 6 but not by 18.
+A simultaneous congruence applies to every split of the colours into
+three nonempty groups in any full colouring. Existence remains open.
+
 **Moving any 17 points** · [Theorem and proof](POWERS.md) · [Arithmetic and small tests](verify_powers.py)
 
 For any full colouring at k = 16, fix any 15 points. Some cycle of the
