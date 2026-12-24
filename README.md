@@ -1,3 +1,13 @@
+**Symmetries of Steiner links** · [Proof and certificates](CENTRES.md) · [Six-colour bounds](SIX_COLOURS.md) · [Direct check](verify_six_witness.py)
+
+For the 13,634 prescribed blocks, the maximum number of compatible
+cyclic layers on 19 points is 23. One example reaches 35,394 blocks.
+In any full extension, at most 8 links on 20 points (improving 94)
+and 1 on 21 points can have a nontrivial symmetry preserving the
+central set. At 22 through 32 points that stabiliser is trivial.
+A separate example reaches 33,154 blocks with 11 and 12 complete
+colours on the two asymmetric links. General existence remains open.
+
 **Asymmetric layers at 19 points** · [Theorem](ASYMMETRIC19.md) · [Certificate](asymmetric19.json) · [Direct check](verify_asymmetric_witness.py) · [Exhaustive search](verify_asymmetric19.py)
 
 The new partial colouring has 16,754 blocks and 1,480 complete faces.
