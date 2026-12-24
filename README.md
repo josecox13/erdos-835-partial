@@ -1,3 +1,12 @@
+**Simultaneous corrections on 32 points** · [Binary consequences](SHARED_CORRECTIONS.md) · [Sharp support gap](SPLIT_GAP.md) · [Local checks](verify_split_gap.py) · [Graph enumeration](verify_split_graphs.py)
+
+For any single system, the number of splits with a nonzero order-14
+difference modulo five is zero, 72, or at least 81. After adding the
+three split functions for each four-set, the count of such four-sets
+is zero, 35, or at least 42. The first gap is sharp for modular changes
+preserving the matching equations and residues. Existence of a binary
+system remains open here.
+
 **Binary joint indicators at 32 points** · [Orders of differences](BINARY_PAIRS.md) · [Distance bound](CUBE_BOUND.md) · [Exact checks](verify_binary_pairs.py)
 
 For any single system, fixing two disjoint pairs gives a binary function
