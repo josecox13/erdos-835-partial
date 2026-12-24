@@ -1,3 +1,11 @@
+**Moving any 17 points** · [Theorem and proof](POWERS.md) · [Arithmetic and small tests](verify_powers.py)
+
+For any full colouring at k = 16, fix any 15 points. Some cycle of the
+other 17 points changes at least 385,579,250 of the 601,080,390 blocks
+under every nonidentity power, even after any relabelling of colours.
+This uses no prescribed initial blocks. It allows other cycles to be
+symmetries and leaves existence open.
+
 **Symmetries of Steiner links** · [Proof and certificates](CENTRES.md) · [Six-colour bounds](SIX_COLOURS.md) · [Direct check](verify_six_witness.py)
 
 For the 13,634 prescribed blocks, the maximum number of compatible
