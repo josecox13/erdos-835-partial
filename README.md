@@ -1,3 +1,12 @@
+**Binary joint indicators at 32 points** · [Orders of differences](BINARY_PAIRS.md) · [Distance bound](CUBE_BOUND.md) · [Exact checks](verify_binary_pairs.py)
+
+For any single system, fixing two disjoint pairs gives a binary function
+of the common fourteen points. Modulo five every one of the 107,880
+functions requires degree at least eight, at least 93,000 require ten
+and at least 18,600 require twelve. For each function, zero is the
+unique closest approximation of degree at most six. These bounds leave
+the existence question open.
+
 **Free choices on 28 points** · [Sharp threshold and proof](EXTENSION28.md) · [Shared moments](SHARED_LINKS.md) · [Switches on 20 points](SWITCHES20.md) · [Extension check](verify_extension28.py) · [Weights](verify_shared_weights.py) · [Switches](verify_switches20.py)
 
 Any independent choices of locally valid modular tables on the 3,108,105
