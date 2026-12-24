@@ -1,3 +1,12 @@
+**Free choices on 28 points** · [Sharp threshold and proof](EXTENSION28.md) · [Shared moments](SHARED_LINKS.md) · [Switches on 20 points](SWITCHES20.md) · [Extension check](verify_extension28.py) · [Weights](verify_shared_weights.py) · [Switches](verify_switches20.py)
+
+Any independent choices of locally valid modular tables on the 3,108,105
+eight-sets of a fixed 28-set extend to all 32 points. This fails at 29.
+The simultaneous linear tests leave at least 177,161,985 free coordinates
+over the field of five elements. The residues can also be represented by
+compatible first and second moments of signed combinations of quadruple
+systems in all 20-point links. A single binary system remains out of reach.
+
 **Testing the factor five** · [Order-five symmetries](FIVE_CYCLES.md) · [Eight-point residues](EIGHT_RESIDUES.md) · [Local checks](verify_eight_residues.py) · [Gap search](verify_residue_gap.py) · [Overlap construction](verify_residue_overlap.py)
 
 A system on 32 points admitting an automorphism of order five cannot
