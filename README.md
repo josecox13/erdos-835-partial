@@ -1,3 +1,12 @@
+**Testing the factor five** · [Order-five symmetries](FIVE_CYCLES.md) · [Eight-point residues](EIGHT_RESIDUES.md) · [Local checks](verify_eight_residues.py) · [Gap search](verify_residue_gap.py) · [Overlap construction](verify_residue_overlap.py)
+
+A system on 32 points admitting an automorphism of order five cannot
+be exceptional in the gcd test. Without assuming any symmetry, each
+eight-set in an exceptional system needs exactly 42 nonzero residues
+arranged as a Steiner quadruple system, or at least 55. The linear
+tests have simultaneous modular solutions on all 10,518,300 eight-sets.
+Their realisation by the same blocks remains open.
+
 **Intersections after disjoint swaps** · [The gcd and the factor five](INTERSECTION_GCD.md) · [Three groups of colours](THREE_GROUPS.md) · [Checks](verify_intersection_gcd.py)
 
 For any two S(15,16,32) systems the gcd of their intersection sizes
